@@ -1,19 +1,19 @@
 class Exfig < Formula
   desc "Export colors, typography, icons, and images from Figma to Xcode, Android, Flutter, and Web"
   homepage "https://github.com/DesignPipe/exfig"
-  version "3.7.0"
+  version "3.7.1"
   license "MIT"
 
   on_macos do
     url "https://github.com/DesignPipe/exfig/releases/download/v#{version}/exfig-macos.zip"
-    sha256 "1ef7027bcb135e6f3840ff76bd405bf1cd1af741b48dac9b7f00bc67cd825b31"
+    sha256 "2ff95101333402150cda4b18642c9dc5b3a6589802f354cc43417bff84c522e2"
 
     depends_on macos: :sonoma
   end
 
   on_linux do
     url "https://github.com/DesignPipe/exfig/releases/download/v#{version}/exfig-linux-x64.tar.gz"
-    sha256 "cb335cd82d3185117c88c1afe73121befc8520040fd04deec74930d6c13b2a3e"
+    sha256 "0c1a3f82a6df51dc40ad67285c0dae7bb01658b3c7909032c4e70a6d3cc27409"
   end
 
   def install
