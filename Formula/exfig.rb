@@ -8,7 +8,7 @@ class Exfig < Formula
     url "https://github.com/DesignPipe/exfig/releases/download/v#{version}/exfig-macos.zip"
     sha256 "fbec26ddae9930c2e2a75941dbfad7b380c0cf367ecad38a14624a6fe2ae80aa"
 
-    depends_on macos: :sonoma
+    depends_on macos: :sequoia
   end
 
   on_linux do
